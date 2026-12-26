@@ -1,0 +1,21 @@
+2026-12-26 14:02:30 INFO  DefaultNoHARMFailoverProxyProvider:64 - Connecting to ResourceManager at resourcemanager/172.18.0.2:8032
+2026-12-26 14:02:31 INFO  JobResourceUploader:907 - Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/root/.staging/job_1798292109341_0007
+2026-12-26 14:02:31 INFO  FileInputFormat:302 - Total input files to process : 1
+2026-12-26 14:02:31 INFO  JobSubmitter:203 - number of splits:43
+2026-12-26 14:02:31 INFO  JobSubmitter:299 - Submitting tokens for job: job_1798292109341_0007
+2026-12-26 14:02:31 INFO  JobSubmitter:300 - Executing with tokens: []
+2026-12-26 14:02:31 INFO  Configuration:2898 - resource-types.xml not found
+2026-12-26 14:02:31 INFO  ResourceUtils:476 - Unable to find 'resource-types.xml'.
+2026-12-26 14:02:31 INFO  YarnClientImpl:356 - Submitted application application_1798292109341_0007
+2026-12-26 14:02:31 INFO  Job:1681 - The url to track the job: http://resourcemanager:8088/proxy/application_1798292109341_0007/
+2026-12-26 14:02:31 INFO  Job:1726 - Running job: job_1798292109341_0007
+2026-12-26 14:02:35 INFO  Job:1747 - Job job_1798292109341_0007 running in uber mode : false
+2026-12-26 14:02:36 INFO  Job:1754 -  map 0% reduce 0%
+2026-12-26 14:03:22 INFO  Job:1754 -  map 6% reduce 0%
+2026-12-26 14:03:29 INFO  Job:1754 -  map 13% reduce 0%
+2026-12-26 14:03:31 INFO  Job:1754 -  map 15% reduce 0%
+2026-12-26 14:03:32 INFO  Job:1754 -  map 18% reduce 0%
+2026-12-26 14:03:34 INFO  Job:1754 -  map 23% reduce 0%
+2026-12-26 14:03:36 INFO  Job:1754 -  map 37% reduce 0%
+2026-12-26 14:03:37 INFO  Job:1754 -  map 48% reduce 0%
+2026-12-26 14:03:38 INFO  Job:1754 -  map 51% reduce 0%

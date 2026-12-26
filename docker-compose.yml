@@ -1,0 +1,36 @@
+name: hadoop-benchmark
+
+x-hadoop: &hadoop
+  image: hadoop-benchmark:3.4.2
+  build: .
+  init: true
+  environment:
+    HADOOP_CONF_DIR: /opt/hadoop/etc/hadoop
+    HADOOP_MAPRED_HOME: /opt/hadoop
+    HADOOP_HEAPSIZE_MAX: "384"
+
+services:
+  namenode:
+    <<: *hadoop
+    command: [namenode]
+    ports:
+      - "127.0.0.1:9870:9870"
+    volumes:
+      - namenode:/var/hadoop/name
+      - ./data:/input-local:ro
+  resourcemanager:
+    <<: *hadoop
+    command: [resourcemanager]
+    ports:
+      - "127.0.0.1:8088:8088"
+  worker:
+    <<: *hadoop
+    command: [worker]
+    depends_on:
+      - namenode
+      - resourcemanager
+    deploy:
+      replicas: 2
+
+volumes:
+  namenode:

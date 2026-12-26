@@ -1,0 +1,3 @@
+Host OS: Windows with Docker Desktop Linux containers
+Host CPU: Intel Core i5-13400, 10 physical cores, 16 logical processors
+Host physical RAM: 25,498,529,792 bytes (23.75 GiB)

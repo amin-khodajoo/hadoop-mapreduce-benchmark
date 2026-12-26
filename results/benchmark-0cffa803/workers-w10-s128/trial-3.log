@@ -1,0 +1,87 @@
+2026-12-26 14:10:37 INFO  DefaultNoHARMFailoverProxyProvider:64 - Connecting to ResourceManager at resourcemanager/172.18.0.2:8032
+2026-12-26 14:10:37 INFO  JobResourceUploader:907 - Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/root/.staging/job_1798294084003_0003
+2026-12-26 14:10:38 INFO  FileInputFormat:302 - Total input files to process : 1
+2026-12-26 14:10:38 INFO  JobSubmitter:203 - number of splits:43
+2026-12-26 14:10:38 INFO  JobSubmitter:299 - Submitting tokens for job: job_1798294084003_0003
+2026-12-26 14:10:38 INFO  JobSubmitter:300 - Executing with tokens: []
+2026-12-26 14:10:38 INFO  Configuration:2898 - resource-types.xml not found
+2026-12-26 14:10:38 INFO  ResourceUtils:476 - Unable to find 'resource-types.xml'.
+2026-12-26 14:10:39 INFO  YarnClientImpl:356 - Submitted application application_1798294084003_0003
+2026-12-26 14:10:39 INFO  Job:1681 - The url to track the job: http://resourcemanager:8088/proxy/application_1798294084003_0003/
+2026-12-26 14:10:39 INFO  Job:1726 - Running job: job_1798294084003_0003
+2026-12-26 14:10:44 INFO  Job:1747 - Job job_1798294084003_0003 running in uber mode : false
+2026-12-26 14:10:44 INFO  Job:1754 -  map 0% reduce 0%
+2026-12-26 14:10:57 INFO  Job:1754 -  map 5% reduce 0%
+2026-12-26 14:10:58 INFO  Job:1754 -  map 35% reduce 0%
+2026-12-26 14:11:09 INFO  Job:1754 -  map 40% reduce 0%
+2026-12-26 14:11:10 INFO  Job:1754 -  map 53% reduce 0%
+2026-12-26 14:11:11 INFO  Job:1754 -  map 63% reduce 0%
+2026-12-26 14:11:12 INFO  Job:1754 -  map 70% reduce 0%
+2026-12-26 14:11:16 INFO  Job:1754 -  map 70% reduce 23%
+2026-12-26 14:11:21 INFO  Job:1754 -  map 88% reduce 23%
+2026-12-26 14:11:22 INFO  Job:1754 -  map 98% reduce 29%
+2026-12-26 14:11:23 INFO  Job:1754 -  map 100% reduce 29%
+2026-12-26 14:11:24 INFO  Job:1754 -  map 100% reduce 100%
+2026-12-26 14:11:24 INFO  Job:1765 - Job job_1798294084003_0003 completed successfully
+2026-12-26 14:11:24 INFO  Job:1772 - Counters: 55
+	File System Counters
+		FILE: Number of bytes read=148644
+		FILE: Number of bytes written=13949574
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=5720875175
+		HDFS: Number of bytes written=2435
+		HDFS: Number of read operations=134
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Launched map tasks=43
+		Launched reduce tasks=1
+		Data-local map tasks=34
+		Rack-local map tasks=9
+		Total time spent by all maps in occupied slots (ms)=859108
+		Total time spent by all reduces in occupied slots (ms)=47994
+		Total time spent by all map tasks (ms)=429554
+		Total time spent by all reduce tasks (ms)=23997
+		Total vcore-milliseconds taken by all map tasks=429554
+		Total vcore-milliseconds taken by all reduce tasks=23997
+		Total megabyte-milliseconds taken by all map tasks=219931648
+		Total megabyte-milliseconds taken by all reduce tasks=12286464
+	Map-Reduce Framework
+		Map input records=65253104
+		Map output records=65253104
+		Map output bytes=771559239
+		Map output materialized bytes=148896
+		Input split bytes=6063
+		Combine input records=65253104
+		Combine output records=10937
+		Reduce input groups=263
+		Reduce shuffle bytes=148896
+		Reduce input records=10937
+		Reduce output records=263
+		Spilled Records=21874
+		Shuffled Maps =43
+		Failed Shuffles=0
+		Merged Map outputs=43
+		GC time elapsed (ms)=39809
+		CPU time spent (ms)=213430
+		Physical memory (bytes) snapshot=16754053120
+		Virtual memory (bytes) snapshot=98428350464
+		Total committed heap usage (bytes)=16552820736
+		Peak Map Physical memory (bytes)=396083200
+		Peak Map Virtual memory (bytes)=2244030464
+		Peak Reduce Physical memory (bytes)=243294208
+		Peak Reduce Virtual memory (bytes)=2245148672
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=5720869112
+	File Output Format Counters 
+		Bytes Written=2435

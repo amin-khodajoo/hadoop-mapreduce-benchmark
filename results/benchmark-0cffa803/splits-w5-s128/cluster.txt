@@ -1,0 +1,140 @@
+NAME                                 IMAGE                    COMMAND                  SERVICE           CREATED          STATUS          PORTS
+hadoop-benchmark-namenode-1          hadoop-benchmark:3.4.2   "/bin/bash /opt/proj…"   namenode          37 minutes ago   Up 37 minutes   127.0.0.1:9870->9870/tcp
+hadoop-benchmark-resourcemanager-1   hadoop-benchmark:3.4.2   "/bin/bash /opt/proj…"   resourcemanager   37 minutes ago   Up 4 minutes    127.0.0.1:8088->8088/tcp
+hadoop-benchmark-worker-1            hadoop-benchmark:3.4.2   "/bin/bash /opt/proj…"   worker            37 minutes ago   Up 4 minutes    
+hadoop-benchmark-worker-2            hadoop-benchmark:3.4.2   "/bin/bash /opt/proj…"   worker            21 minutes ago   Up 21 minutes   
+hadoop-benchmark-worker-3            hadoop-benchmark:3.4.2   "/bin/bash /opt/proj…"   worker            21 minutes ago   Up 21 minutes   
+hadoop-benchmark-worker-4            hadoop-benchmark:3.4.2   "/bin/bash /opt/proj…"   worker            21 minutes ago   Up 4 minutes    
+hadoop-benchmark-worker-5            hadoop-benchmark:3.4.2   "/bin/bash /opt/proj…"   worker            21 minutes ago   Up 21 minutes   
+
+Configured Capacity: 5405505884160 (4.92 TB)
+Present Capacity: 4992826446535 (4.54 TB)
+DFS Remaining: 4992822050816 (4.54 TB)
+DFS Used: 4395719 (4.19 MB)
+DFS Used%: 0.00%
+Replicated Blocks:
+	Under replicated blocks: 2
+	Blocks with corrupt replicas: 0
+	Missing blocks: 10
+	Missing blocks (with replication factor 1): 10
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+Erasure Coded Block Groups: 
+	Low redundancy block groups: 0
+	Block groups with corrupt internal blocks: 0
+	Missing block groups: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+
+-------------------------------------------------
+Live datanodes (5):
+
+Name: 172.18.0.4:9866 (hadoop-benchmark-worker-4.hadoop-benchmark_default)
+Hostname: d3e1f8ca530a
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 82221 (80.29 KB)
+Non DFS Used: 27544309459 (25.65 GB)
+DFS Remaining: 998564429824 (929.99 GB)
+DFS Used%: 0.00%
+DFS Remaining%: 92.37%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Sat Dec 26 14:12:33 UTC 2026
+Last Block Report: Sat Dec 26 14:08:02 UTC 2026
+Num of Blocks: 4
+
+
+Name: 172.18.0.5:9866 (hadoop-benchmark-worker-2.hadoop-benchmark_default)
+Hostname: bb9b62925ff1
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 581625 (567.99 KB)
+Non DFS Used: 27543842823 (25.65 GB)
+DFS Remaining: 998564397056 (929.99 GB)
+DFS Used%: 0.00%
+DFS Remaining%: 92.37%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Sat Dec 26 14:12:34 UTC 2026
+Last Block Report: Sat Dec 26 13:50:51 UTC 2026
+Num of Blocks: 5
+
+
+Name: 172.18.0.6:9866 (hadoop-benchmark-worker-1.hadoop-benchmark_default)
+Hostname: 5a2abb86e7c1
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 1617913 (1.54 MB)
+Non DFS Used: 27542773767 (25.65 GB)
+DFS Remaining: 998564429824 (929.99 GB)
+DFS Used%: 0.00%
+DFS Remaining%: 92.37%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Sat Dec 26 14:12:33 UTC 2026
+Last Block Report: Sat Dec 26 14:08:02 UTC 2026
+Num of Blocks: 14
+
+
+Name: 172.18.0.7:9866 (hadoop-benchmark-worker-5.hadoop-benchmark_default)
+Hostname: 4af59ba6c19c
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 610872 (596.55 KB)
+Non DFS Used: 27543813576 (25.65 GB)
+DFS Remaining: 998564397056 (929.99 GB)
+DFS Used%: 0.00%
+DFS Remaining%: 92.37%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Sat Dec 26 14:12:34 UTC 2026
+Last Block Report: Sat Dec 26 13:50:51 UTC 2026
+Num of Blocks: 6
+
+
+Name: 172.18.0.8:9866 (hadoop-benchmark-worker-3.hadoop-benchmark_default)
+Hostname: 995c946b0dfb
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 1503088 (1.43 MB)
+Non DFS Used: 27542921360 (25.65 GB)
+DFS Remaining: 998564397056 (929.99 GB)
+DFS Used%: 0.00%
+DFS Remaining%: 92.37%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Sat Dec 26 14:12:34 UTC 2026
+Last Block Report: Sat Dec 26 13:50:51 UTC 2026
+Num of Blocks: 11
+
+
+
+2026-12-26 14:12:36 INFO  DefaultNoHARMFailoverProxyProvider:64 - Connecting to ResourceManager at resourcemanager/172.18.0.2:8032
+Total Nodes:5
+         Node-Id	     Node-State	Node-Http-Address	Number-of-Running-Containers
+5a2abb86e7c1:43863	        RUNNING	5a2abb86e7c1:8042	                           0
+995c946b0dfb:41483	        RUNNING	995c946b0dfb:8042	                           0
+4af59ba6c19c:37485	        RUNNING	4af59ba6c19c:8042	                           0
+bb9b62925ff1:39089	        RUNNING	bb9b62925ff1:8042	                           0
+d3e1f8ca530a:44555	        RUNNING	d3e1f8ca530a:8042	                           0

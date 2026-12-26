@@ -1,0 +1,2 @@
+Found 1 items
+-rw-r--r--   1 root supergroup         30 2026-12-26 13:29 /benchmark/smoke-d452f560/smoke-w2-s128/trips.tsv

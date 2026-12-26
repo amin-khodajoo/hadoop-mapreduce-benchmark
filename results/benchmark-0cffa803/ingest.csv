@@ -1,0 +1,5 @@
+condition,dataset_bytes,workers,put_seconds
+workers-w1-s128,5720697080,1,311.362
+workers-w5-s128,5720697080,5,264.089
+workers-w10-s128,5720697080,10,257.216
+splits,5720697080,5,243.366

@@ -1,0 +1,1 @@
+Docker OS=linux CPUs=16 RAM bytes=12406951936

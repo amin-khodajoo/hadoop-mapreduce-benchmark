@@ -1,0 +1,6 @@
+ Container hadoop-benchmark-resourcemanager-1  Running
+ Container hadoop-benchmark-namenode-1  Running
+ Container hadoop-benchmark-worker-2  Starting
+ Container hadoop-benchmark-worker-2  Started
+ Container hadoop-benchmark-worker-1  Starting
+ Container hadoop-benchmark-worker-1  Started

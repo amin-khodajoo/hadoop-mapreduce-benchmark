@@ -1,0 +1,2 @@
+series,dataset_bytes,workers,split_mib,trial,map_tasks,reduce_tasks,map_attempts,reduce_attempts,data_local_maps,shuffle_bytes,wall_seconds,validation
+smoke,30,2,128,1,1,1,1,1,1,30,18.185,"MATCH: 2 categories, 3 records"

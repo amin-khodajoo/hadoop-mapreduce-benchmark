@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<configuration>
+  <property><name>dfs.namenode.name.dir</name><value>file:///var/hadoop/name</value></property>
+  <property><name>dfs.datanode.data.dir</name><value>file:///var/hadoop/data</value></property>
+  <property><name>dfs.blocksize</name><value>536870912</value></property>
+  <property><name>dfs.replication</name><value>1</value></property>
+  <property><name>dfs.namenode.datanode.registration.ip-hostname-check</name><value>false</value></property>
+  <property><name>dfs.namenode.heartbeat.recheck-interval</name><value>5000</value></property>
+  <property><name>dfs.heartbeat.interval</name><value>2</value></property>
+</configuration>
